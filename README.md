@@ -6,7 +6,7 @@
 > [!TIP]
 > 動手動腦，到老不煩惱。
 
-![專案預覽](./assets/4seniorsLearning.png)
+![專案預覽](./4seniorsLearning.png)
 
 ### ✨ 主要內容
 * **對象**：長青學苑的長者，還有 104 高年級網站的學員.
