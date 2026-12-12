@@ -5,7 +5,7 @@
 > [!TIP]
 > 動手動腦，到老不煩惱。
 
-![長者一起學習使用手機](./images/step-01.jpg)
+![長者一起學習使用手機](./images/4seniorsLearning.png)
 〈sub〉本圖由AI生成。提示詞：「」〈/sub〉
 
 ## ✨ 課程簡介
