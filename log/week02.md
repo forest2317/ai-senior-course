@@ -1,18 +1,21 @@
-# 第 1 週學習日誌
+# 第 2 週學習日誌
 
 <!-- 每週日填寫，記錄學到什麼、卡在哪裡 -->
 
 ## 這週完成
-- 建立 GitHub 帳號與 repo
-- 學會在網頁上新增檔案、寫 Markdown
+- 生成式 AI 的提示工程(Google for Developers) #4 #5 #9課，整理重點
+- [ 提示工程指南 | Prompt Engineering Guide ](https://www.promptingguide.ai/zh)整理重點
+- 產生提示公式草稿
+- 實測 Android 手機和 iPad   
 
 ## 卡關與解法
-- 在網頁存檔時誤選「建立新分支」，造成多個多餘分支。
-  解法：Commit 時要選「Commit directly to the main branch」。
+- 反覆追問修正，與比對驗證，分屬不同的動作
+  
 
 ## 待學清單
 <!-- 好奇但本週不碰的東西記在這裡 -->
-- 分支與 pull request 的正確用法
+- [ 提示工程指南 | Prompt Engineering Guide ](https://www.promptingguide.ai/zh)
+  有進階的提示用法，待有閒暇再抽空閱讀
 
 ## 下週目標
-- 蒐集繁中 AI 資源，建立 resources.md
+- 
