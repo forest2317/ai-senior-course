@@ -12,7 +12,7 @@
 | 貼圖 | Gemini | N | Y | Y  | Y | Y | 2026-12-19 |
 | 動畫 | ChatGPT | N | Y | Y | N | Y | 2026-12-19 |
 | 動畫 | Gemini | Y | Y | Y | N | N | 2026-12-19  |
-| 翻譯 | ChatGPT | | | | | | |
-| 翻譯 | Gemini | | | | | | |
-| 去背 | ChatGPT | | | | | | |
-| 去背 | Gemini | | | | | | |
+| 翻譯 | ChatGPT | N | Y | N | Y | Y | 2026-12-23 |
+| 翻譯 | Gemini | N | Y | N | Y | Y | 2026-12-23 |
+| 去背 | ChatGPT | N | Y | N | Y | N | 2026-12-23 |
+| 去背 | Gemini | N | Y | N | Y | N | 2026-12-23 |
