@@ -14,5 +14,5 @@
 | 動畫 | Gemini | Y | Y | Y | N | N | 2026-12-19  |
 | 翻譯 | ChatGPT | N | Y | N | Y | Y | 2026-12-23 |
 | 翻譯 | Gemini | N | Y | N | Y | Y | 2026-12-23 |
-| 去背 | ChatGPT | N | Y | N | Y | N | 2026-12-23 |
-| 去背 | Gemini | N | Y | N | Y | N | 2026-12-23 |
+| 去背 | ChatGPT | N | Y | N | Y | Y | 2026-12-23 |
+| 去背 | Gemini | N | Y | N | Y | Y | 2026-12-23 |
